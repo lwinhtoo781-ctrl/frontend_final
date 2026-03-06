@@ -1,0 +1,9 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(to bottom right, #eef4ff, #f8fafc);
+  color: #111827;
+}
